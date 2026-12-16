@@ -1,4 +1,7 @@
 __pycache__/
-*.pyc
+*.py[cod]
 *.db
+*.sqlite3
 .env
+.venv/
+venv/
