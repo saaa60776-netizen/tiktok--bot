@@ -2,3 +2,5 @@ pyTelegramBotAPI
 yt-dlp
 Flask
 waitress
+requests
+Pillow
